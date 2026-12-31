@@ -30,7 +30,7 @@ If you are wondering what the sorting of microfluidic droplets is, we reccomend 
 <p align="left">
 <img src="./images/dropletsorting.jpg" width="500">
 </p>
-Figure from [Pryszlak, Wenzel et al., Cell Reports Methods 2, 100137 (2022)](https://doi.org/10.1016/j.crmeth.2021.100137), licensed CC BY-NC-ND 4.0. The chip design and images show experiments done at EMBL Heidelberg as an example, not the instrument in this repository.
+Figure section from [Pryszlak, Wenzel et al., Cell Reports Methods 2, 100137 (2022)](https://doi.org/10.1016/j.crmeth.2021.100137), licensed CC BY-NC-ND 4.0. The chip design and images show experiments done at EMBL Heidelberg as an example, not the instrument in this repository.
 
 ## Preview of the components 
 
@@ -55,6 +55,7 @@ Droplets are moved using our [microfluidics controller](https://github.com/wenze
 <p align="left">
 <img src="./images/sorting-chip.jpg" width="400">
 </p>
+Photo: sorting chip on a droplet sorting set-up at EMBL Heidelberg.
 
 ## Commercial and OEM components
 
